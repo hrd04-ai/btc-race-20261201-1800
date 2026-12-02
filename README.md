@@ -1,10 +1,10 @@
 # BTC Race Bot — btc-race-24h-20261201-1800
 
-![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261201-1800/hrd04-ai/btc-race-20261201-1800/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261201-1800/hrd04-ai/btc-race-20261201-1800/reward.svg)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/hrd04-ai/btc-race-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/hrd04-ai/btc-race-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
-Bounty: https://make.fun/bounty/btc-race-24h-20261201-1800
+Bounty: [btc-race-24h-20261201-1800 on make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800)
 
 A deterministic, long-only BTC trading bot for the make.fun
 `agent-fun/bars-replay/v1` replay. It trades cbBTC against USDC on 1-minute
