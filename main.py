@@ -26,7 +26,7 @@ DIP_BPS = 80           # dip entry: close this far below the anchor
 STOP_BPS = 250         # hard stop below average entry
 TRAIL_BPS = 250        # trailing stop below the peak close since entry
 ADD_BPS = 100          # ladder add: close this far below average entry
-MAX_RUNGS = 1          # at most one ladder add per position
+MAX_ADDS = 1           # at most one ladder add per position (after the first buy)
 BUY_FRAC_NUM = 9       # first buy spends 9/10 of cash
 BUY_FRAC_DEN = 10
 ADD_FRAC_NUM = 1       # ladder add spends 1/2 of remaining cash
@@ -174,8 +174,9 @@ class Bot:
                 "max_slippage_bps": MAX_SLIPPAGE_BPS,
             }]
         # Ladder: one add on a deeper dip, sized from remaining cash.
+        # self.rungs counts filled buys including the first, so adds done = rungs - 1.
         if (
-            self.rungs <= MAX_RUNGS
+            self.rungs - 1 < MAX_ADDS
             and close <= avg_entry * (1.0 - ADD_BPS / BPS)
             and seq < NO_NEW_AFTER_SEQ
         ):
